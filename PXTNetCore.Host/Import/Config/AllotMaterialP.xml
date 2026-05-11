@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<!--海关成品分配 Excel导入数据模型-->
+<TableConfig>
+  <!--统一编码-->
+  <ColumnName Enabled="true" >
+    <DbProperty>book_unified_coding</DbProperty>
+    <ExcelProperty>统一编码</ExcelProperty>
+  </ColumnName>
+  <!--成品料号-->
+  <ColumnName Enabled="true" >
+    <DbProperty>mtrlp_no</DbProperty>
+    <ExcelProperty>成品料号</ExcelProperty>
+  </ColumnName>
+  <!--ERP物料编码-->
+  <ColumnName Enabled="true" >
+    <DbProperty>erp_material_number</DbProperty>
+    <ExcelProperty>ERP物料编码</ExcelProperty>
+  </ColumnName>
+</TableConfig>

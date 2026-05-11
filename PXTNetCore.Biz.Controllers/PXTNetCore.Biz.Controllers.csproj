@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>disable</Nullable>
+    <GenerateDocumentationFile>True</GenerateDocumentationFile>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.Mvc.Core" Version="2.2.5" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Cps.Jods.Hangfire\Cps.Jods.ToHangfire.csproj" />
+    <ProjectReference Include="..\PXTNetCore.Auth\PXTNetCore.Auth.csproj" />
+    <ProjectReference Include="..\PXTNetCore.Biz.Application\PXTNetCore.Biz.Application.csproj" />
+    <ProjectReference Include="..\PXTNetCore.Cache\PXTNetCore.Cache.csproj" />
+    <ProjectReference Include="..\PXTNetCore.Extensions\PXTNetCore.Extensions.csproj" />
+    <ProjectReference Include="..\PXTNetCore.Kingdee\PXTNetCore.Kingdee.csproj" />
+    <ProjectReference Include="..\PXTNetCore.Logger\PXTNetCore.Logger.csproj" />
+    <ProjectReference Include="..\PXTNetCore.Services\PXTNetCore.Biz.Services.csproj" />
+  </ItemGroup>
+
+</Project>

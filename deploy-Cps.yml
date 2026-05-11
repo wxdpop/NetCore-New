@@ -1,0 +1,94 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: cps
+  namespace: rs-dev
+  labels:
+    app: cps
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: cps
+  template:
+    metadata:
+      labels:
+        app: cps
+    spec:
+      imagePullSecrets:
+        - name: rs-registry
+      nodeSelector:
+        filenode: 'true'
+      volumes:
+        - name: logs
+          hostPath:
+            path: /data/dev/saas/cps/logs
+            type: ''
+            volumes:
+        - name: files
+          hostPath:
+            path: /data/dev/saas/cps/files
+            type: ''
+      containers:
+        - name: cps
+          image: harbor-rongshu-saas.com/netcore/cps:master.1230.1
+          imagePullPolicy: Always
+          env:
+            - name: mysql
+              value: mysql
+            - name: mysql.schema
+              value: cps_management
+            - name: mysql.Pwd
+              valueFrom:
+                configMapKeyRef:
+                  name: mysql-config
+                  key: password
+            - name: redis
+              value: redis
+            - name: redis.Pwd
+              valueFrom:
+                configMapKeyRef:
+                  name: redis-config
+                  key: password
+            - name: redis.writeBuffer
+              value: '5242880'
+            - name: K3Cloud.ServerHost
+              value: http://192.168.28.120/K3Cloud
+            - name: K3Cloud.Token
+              value: 6382cb5a702164|WMS_ERP|123654|2052
+            - name: DataWarehouse.ServerHost
+              value: http://192.168.88.56:8520
+            - name: DataWarehouse.Token
+              value: 2faccd0127c9c88198b41a7539750fa1
+          ports:
+            - containerPort: 80
+          resources:
+            limits:
+              cpu: '4'
+              memory: 2048Mi
+            requests:
+              cpu: '1'
+              memory: 1024Mi
+          volumeMounts:
+            - name: logs
+              mountPath: /app/logs
+            - name: files
+              mountPath: /app/UploadFiles       
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: cps
+  namespace: rs-dev
+  labels:
+    app: cps
+spec:
+  type: NodePort
+  selector:
+    app: cps
+  ports:
+    - name: cps
+      protocol: TCP
+      port: 80
+      targetPort: 80
+      nodePort: 30050

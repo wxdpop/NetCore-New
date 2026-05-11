@@ -1,0 +1,124 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<!--成品Excel导入数据模型-->
+<TableConfig>
+  <!--成品序号-->
+  <ColumnName Enabled="true" >
+    <DbProperty>mtrl_seq</DbProperty>
+    <ExcelProperty>成品序号</ExcelProperty>
+  </ColumnName>
+  <!--统一编号-->
+  <ColumnName Enabled="true" >
+    <DbProperty>book_unified_coding</DbProperty>
+    <ExcelProperty>统一编号</ExcelProperty>
+  </ColumnName>
+  <!--成品料号-->
+  <ColumnName Enabled="true" >
+    <DbProperty>mtrl_no</DbProperty>
+    <ExcelProperty>成品料号</ExcelProperty>
+  </ColumnName>
+  <!--成品编码-->
+  <ColumnName Enabled="true" >
+    <DbProperty>number</DbProperty>
+    <ExcelProperty>成品编码</ExcelProperty>
+  </ColumnName>
+  <!--成品名称-->
+  <ColumnName Enabled="true" >
+    <DbProperty>mtrl_name</DbProperty>
+    <ExcelProperty>成品名称</ExcelProperty>
+  </ColumnName>
+  <!--规格型号-->
+  <ColumnName Enabled="true" >
+    <DbProperty>description</DbProperty>
+    <ExcelProperty>规格型号</ExcelProperty>
+  </ColumnName>
+  <!--申报计量单位-->
+  <ColumnName Enabled="true" >
+    <DbProperty>declare_unit_name</DbProperty>
+    <ExcelProperty>申报计量单位</ExcelProperty>
+  </ColumnName>
+  <!--法定计量单位-->
+  <ColumnName Enabled="true" >
+    <DbProperty>legal_unit_name</DbProperty>
+    <ExcelProperty>法定计量单位</ExcelProperty>
+  </ColumnName>
+  <!--法定第二计量单位-->
+  <ColumnName Enabled="true" >
+    <DbProperty>legal_sed_unit_name</DbProperty>
+    <ExcelProperty>法定第二计量单位</ExcelProperty>
+  </ColumnName>
+  <!--申报单价-->
+  <ColumnName Enabled="true" >
+    <DbProperty>price</DbProperty>
+    <ExcelProperty>申报单价</ExcelProperty>
+  </ColumnName>
+  <!--币别-->
+  <ColumnName Enabled="true" >
+    <DbProperty>currency_name</DbProperty>
+    <ExcelProperty>币别</ExcelProperty>
+  </ColumnName>
+  <!--申报数量-->
+  <ColumnName Enabled="true" >
+    <DbProperty>qty</DbProperty>
+    <ExcelProperty>数量</ExcelProperty>
+  </ColumnName>
+  <!--申报总价-->
+  <ColumnName Enabled="true" >
+    <DbProperty>amount</DbProperty>
+    <ExcelProperty>申报总价</ExcelProperty>
+  </ColumnName>
+  <!--产销地区-->
+  <ColumnName Enabled="true" >
+    <DbProperty>regions_name</DbProperty>
+    <ExcelProperty>产销地区</ExcelProperty>
+  </ColumnName>
+  <!--免征方式-->
+  <ColumnName Enabled="true" >
+    <DbProperty>exem_method</DbProperty>
+    <ExcelProperty>免征方式</ExcelProperty>
+  </ColumnName>
+  <!--修改标志-->
+  <ColumnName Enabled="true" >
+    <DbProperty>modify_mark</DbProperty>
+    <ExcelProperty>修改标志</ExcelProperty>
+  </ColumnName>
+  <!--单耗质疑标志-->
+  <ColumnName Enabled="true" >
+    <DbProperty>perform_mark</DbProperty>
+    <ExcelProperty>单耗质疑标志</ExcelProperty>
+  </ColumnName>
+  <!--商品属性-->
+  <ColumnName Enabled="true" >
+    <DbProperty>mtrl_descrip</DbProperty>
+    <ExcelProperty>商品属性</ExcelProperty>
+  </ColumnName>
+  <!--海关执行标志-->
+  <ColumnName Enabled="true" >
+    <DbProperty>customs_mark</DbProperty>
+    <ExcelProperty>海关执行标志</ExcelProperty>
+  </ColumnName>
+  <!--磋商标志-->
+  <ColumnName Enabled="true" >
+    <DbProperty>negotiation_mark</DbProperty>
+    <ExcelProperty>磋商标志</ExcelProperty>
+  </ColumnName>
+  <!--备注-->
+  <ColumnName Enabled="true" >
+    <DbProperty>remark</DbProperty>
+    <ExcelProperty>备注</ExcelProperty>
+  </ColumnName>
+  <!--单耗A-->
+  <ColumnName Enabled="true" >
+    <DbProperty>out_bill_lossa</DbProperty>
+    <ExcelProperty>单耗A</ExcelProperty>
+  </ColumnName>
+  <!--单耗B-->
+  <ColumnName Enabled="true" >
+    <DbProperty>out_bill_lossb</DbProperty>
+    <ExcelProperty>单耗B</ExcelProperty>
+  </ColumnName>
+  <!--单耗C-->
+  <ColumnName Enabled="true" >
+    <DbProperty>out_bill_lossc</DbProperty>
+    <ExcelProperty>单耗C</ExcelProperty>
+  </ColumnName>
+</TableConfig>

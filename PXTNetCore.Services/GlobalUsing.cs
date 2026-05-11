@@ -1,0 +1,9 @@
+﻿global using System;
+global using System.Collections.Generic;
+global using System.Linq;
+global using System.Text;
+global using System.Threading.Tasks;
+global using PXTNetCore.Biz.DateModel;
+global using PXTNetCore.DBUtility;
+global using PXTNetCore.Biz.Services.Interface;
+global using System.Data;

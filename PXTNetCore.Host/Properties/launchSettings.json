@@ -1,0 +1,43 @@
+{
+  "profiles": {
+    "Cps.Host.Webapi": {
+      "commandName": "Project",
+      "launchBrowser": true,
+      "launchUrl": "swagger",
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development"
+        //"mysql": "192.168.8.160",
+        //"mysql.schema": "cps_management",
+        //"mysql.Pwd": "123456",
+        //"redis": "192.168.8.160:6379",
+        //"redis.writeBuffer": "5242880",
+        //"K3Cloud.ServerHost": "http://192.168.28.120/K3Cloud",
+        //"K3Cloud.Token": "6382cb5a702164|WMS_ERP|123654|2052",
+        //"DataWarehouse.ServerHost": "http://192.168.88.56:8520",
+        //"DataWarehouse.Token": "2faccd0127c9c88198b41a7539750fa1"
+      },
+      "applicationUrl": "http://localhost:5185/"
+    },
+    "Docker": {
+      "commandName": "Docker",
+      "launchBrowser": true,
+      "launchUrl": "{Scheme}://{ServiceHost}:{ServicePort}/swagger",
+      "publishAllPorts": true,
+      "useSSL": false,
+      "httpPort": 5186,
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development",
+        "mysql": "192.168.8.160",
+        "mysql.schema": "cps_management",
+        "mysql.Pwd": "123456",
+        "redis": "192.168.8.160:6379",
+        "redis.Pwd": "",
+        "redis.writeBuffer": "5242880",
+        "K3Cloud.ServerHost": "http://192.168.28.120/K3Cloud",
+        "K3Cloud.Token": "6382cb5a702164|WMS_ERP|123654|2052",
+        "DataWarehouse.ServerHost": "http://192.168.88.56:8520",
+        "DataWarehouse.Token": "2faccd0127c9c88198b41a7539750fa1"
+      }
+    }
+  }
+}

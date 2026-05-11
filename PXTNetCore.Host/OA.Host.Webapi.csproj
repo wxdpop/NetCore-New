@@ -1,0 +1,109 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.Web">
+
+	<PropertyGroup>
+		<TargetFramework>net6.0</TargetFramework>
+		<Nullable>disable</Nullable>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<UserSecretsId>9d5177d1-3b9f-47b8-9ef5-f4dbb227dc05</UserSecretsId>
+		<DockerDefaultTargetOS>Linux</DockerDefaultTargetOS>
+		<GenerateDocumentationFile>True</GenerateDocumentationFile>
+		<DockerComposeProjectPath>..\docker-compose.dcproj</DockerComposeProjectPath>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<!--<PackageReference Include="Microsoft.AspNetCore.Mvc.NewtonsoftJson" Version="6.0.10" />
+		<PackageReference Include="Newtonsoft.Json" Version="13.0.1" />
+		<PackageReference Include="Swashbuckle.AspNetCore" Version="6.0.0" />-->
+		<PackageReference Include="Microsoft.VisualStudio.Azure.Containers.Tools.Targets" Version="1.17.0" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<ProjectReference Include="..\Cps.Jods.Hangfire\Cps.Jods.ToHangfire.csproj" />
+		<ProjectReference Include="..\PXTNetCore.Auth\PXTNetCore.Auth.csproj" />
+		<ProjectReference Include="..\PXTNetCore.Biz.Application\PXTNetCore.Biz.Application.csproj" />
+		<ProjectReference Include="..\PXTNetCore.Biz.Controllers\PXTNetCore.Biz.Controllers.csproj" />
+		<ProjectReference Include="..\PXTNetCore.CommFramework\PXTNetCore.CommFramework.csproj" />
+		<ProjectReference Include="..\PXTNetCore.Common\PXTNetCore.Common.csproj" />
+		<ProjectReference Include="..\PXTNetCore.Extensions\PXTNetCore.Extensions.csproj" />
+		<ProjectReference Include="..\PXTNetCore.Kingdee\PXTNetCore.Kingdee.csproj" />
+		<ProjectReference Include="..\PXTNetCore.Logger\PXTNetCore.Logger.csproj" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<Content Remove="nlog.config" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<None Include="..\Dockerfile" Link="Dockerfile" />
+		<None Include="nlog.config">
+			<CopyToOutputDirectory>Always</CopyToOutputDirectory>
+		</None>
+	</ItemGroup>
+
+	<ItemGroup>
+		<ProjectReference Include="..\PXTNetCore.Services\PXTNetCore.Biz.Services.csproj" />
+		<ProjectReference Include="..\rongshu.DataWarehouse\rongshu.DataWarehouse.csproj" />
+		<ProjectReference Include="..\rongshu.jobs\rongshu.cps.jobs.csproj" />
+	</ItemGroup>
+
+	<ItemGroup>
+	  <None Update="arun.cmd">
+	    <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+	  </None>
+	</ItemGroup>
+
+	<ProjectExtensions><VisualStudio><UserProperties properties_4launchsettings_1json__JsonSchema="" /></VisualStudio></ProjectExtensions>
+
+	<ItemGroup>
+	  <None Update="..\.dockerignore">
+	    <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+	  </None>
+	  <None Update="Import\Config\AllotMaterial.xml">
+	    <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+	  </None>
+	  <None Update="Import\Config\AllotMaterialP.xml">
+	    <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+	  </None>
+	  <None Update="Import\Config\BOM.xml">
+	    <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+	  </None>
+	  <None Update="Import\Config\Material.xml">
+	    <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+	  </None>
+	  <None Update="Import\Config\MaterialP.xml">
+	    <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+	  </None>
+	  <None Update="Import\Template\MaterialProduct.xlsx">
+	    <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+	  </None>
+	  <None Update="Import\Template\Material.xlsx">
+	    <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+	  </None>
+	  <None Update="Import\Template\AllotMaterialProduct.xlsx">
+	    <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+	  </None>
+	  <None Update="Import\Template\AllotMaterial.xlsx">
+	    <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+	  </None>
+	  <None Update="Import\Template\CustomsBom.xlsx">
+	    <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+	  </None>
+	  <None Update="Properties\launchSettings.json">
+	    <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+	  </None>
+	</ItemGroup>
+
+	<ItemGroup>
+	  <Folder Include="Properties\PublishProfiles\" />
+	</ItemGroup>
+
+	<ItemGroup>
+	  <Content Update="appsettings.json">
+	    <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+	  </Content>
+	  <Content Update="appsettings.windows.json">
+	    <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+	  </Content>
+	</ItemGroup>
+
+</Project>

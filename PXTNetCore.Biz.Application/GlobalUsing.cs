@@ -1,0 +1,16 @@
+﻿global using System;
+global using System.Collections.Generic;
+global using System.Linq;
+global using System.Text;
+global using System.Threading.Tasks;
+global using Microsoft.Extensions.Logging;
+global using Org.BouncyCastle.Asn1.Ocsp;
+global using PXTNetCore.Biz.Application.Interface;
+global using PXTNetCore.Biz.DateModel;
+global using PXTNetCore.Biz.Services.Interface;
+global using PXTNetCore.CommFramework;
+global using PXTNetCore.Common;
+global using PXTNetCore.Extensions;
+global using PXTNetCore.Common.Enum;
+global using PXTNetCore.Biz.Application.Impl;
+global using Microsoft.AspNetCore.Http;

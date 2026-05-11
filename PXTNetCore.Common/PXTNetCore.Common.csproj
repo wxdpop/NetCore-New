@@ -1,0 +1,17 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>netstandard2.0</TargetFramework>
+    <Nullable>disable</Nullable>
+    <GenerateDocumentationFile>True</GenerateDocumentationFile>
+  </PropertyGroup>
+	<ItemGroup>
+		<PackageReference Include="New.LumiSoft.Net" Version="1.0.0" />
+		<PackageReference Include="Newtonsoft.Json" Version="13.0.1" />
+		<PackageReference Include="EmitMapper.Core" Version="1.0.2" />
+		<PackageReference Include="ZKWeb.System.Drawing" Version="4.0.1" />
+	</ItemGroup>
+	<ItemGroup>
+	  <Folder Include="Const\" />
+	</ItemGroup>
+</Project>

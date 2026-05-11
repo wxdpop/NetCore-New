@@ -1,0 +1,99 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<!--海关Bom Excel导入数据模型-->
+<TableConfig>
+  <!--海关BOM序号-->
+  <ColumnName Enabled="true" >
+    <DbProperty>seq</DbProperty>
+    <ExcelProperty>海关BOM序号</ExcelProperty>
+  </ColumnName>
+  <!--统一编码-->
+  <ColumnName Enabled="true" >
+    <DbProperty>book_unified_coding</DbProperty>
+    <ExcelProperty>统一编码</ExcelProperty>
+  </ColumnName>
+  <!--成品序号-->
+  <ColumnName Enabled="true" >
+    <DbProperty>mtrlp_seq</DbProperty>
+    <ExcelProperty>成品序号</ExcelProperty>
+  </ColumnName>
+  <!--成品料号-->
+  <ColumnName Enabled="true" >
+    <DbProperty>mtrlp_no</DbProperty>
+    <ExcelProperty>成品料号</ExcelProperty>
+  </ColumnName>
+  <!--成品编码-->
+  <ColumnName Enabled="true" >
+    <DbProperty>mtrlp_number</DbProperty>
+    <ExcelProperty>成品编码</ExcelProperty>
+  </ColumnName>
+  <!--成品名称-->
+  <ColumnName Enabled="true" >
+    <DbProperty>mtrlp_name</DbProperty>
+    <ExcelProperty>成品名称</ExcelProperty>
+  </ColumnName>
+  <!--料件序号-->
+  <ColumnName Enabled="true" >
+    <DbProperty>mtrl_seq</DbProperty>
+    <ExcelProperty>料件序号</ExcelProperty>
+  </ColumnName>
+  <!--料件料号-->
+  <ColumnName Enabled="true" >
+    <DbProperty>mtrl_no</DbProperty>
+    <ExcelProperty>料件料号</ExcelProperty>
+  </ColumnName>
+  <!--料件编码-->
+  <ColumnName Enabled="true" >
+    <DbProperty>mtrl_number</DbProperty>
+    <ExcelProperty>料件编码</ExcelProperty>
+  </ColumnName>
+  <!--料件名称-->
+  <ColumnName Enabled="true" >
+    <DbProperty>mtrl_name</DbProperty>
+    <ExcelProperty>料件名称</ExcelProperty>
+  </ColumnName>
+  <!--单耗版本号-->
+  <ColumnName Enabled="true" >
+    <DbProperty>bom_vesion_id</DbProperty>
+    <ExcelProperty>单耗版本号</ExcelProperty>
+  </ColumnName>
+  <!--净耗-->
+  <ColumnName Enabled="true" >
+    <DbProperty>bom_used</DbProperty>
+    <ExcelProperty>净耗</ExcelProperty>
+  </ColumnName>
+  <!--有形损耗率（%）-->
+  <ColumnName Enabled="true" >
+    <DbProperty>tangible_loss</DbProperty>
+    <ExcelProperty>有形损耗率（%）</ExcelProperty>
+  </ColumnName>
+  <!--无形损耗率（%）-->
+  <ColumnName Enabled="true" >
+    <DbProperty>intangible_loss</DbProperty>
+    <ExcelProperty>无形损耗率（%）</ExcelProperty>
+  </ColumnName>
+  <!--单耗申报状态-->
+  <ColumnName Enabled="true" >
+    <DbProperty>status_name</DbProperty>
+    <ExcelProperty>单耗申报状态</ExcelProperty>
+  </ColumnName>
+  <!--保税料件比例（%）-->
+  <ColumnName Enabled="true" >
+    <DbProperty>bom_mtrl_rate</DbProperty>
+    <ExcelProperty>保税料件比例（%）</ExcelProperty>
+  </ColumnName>
+  <!--修改标志-->
+  <ColumnName Enabled="true" >
+    <DbProperty>modify_mark</DbProperty>
+    <ExcelProperty>修改标志</ExcelProperty>
+  </ColumnName>
+  <!--企业执行标志-->
+  <ColumnName Enabled="true" >
+    <DbProperty>exe_mark</DbProperty>
+    <ExcelProperty>企业执行标志</ExcelProperty>
+  </ColumnName>
+  <!--备注-->
+  <ColumnName Enabled="true" >
+    <DbProperty>note</DbProperty>
+    <ExcelProperty>备注</ExcelProperty>
+  </ColumnName>
+</TableConfig>
